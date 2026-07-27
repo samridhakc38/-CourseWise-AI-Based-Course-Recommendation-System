@@ -1,0 +1,35 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Aarav Sharma",
+    "gpa": 3.4,
+    "completed_courses": ["CS101", "MA210"],
+    "interests": {"artificial_intelligence": 0.9, "data_science": 0.7, "cybersecurity": 0.2},
+    "skills": {"programming": 4, "statistics": 3, "problem_solving": 4},
+    "career_goal": "machine_learning_engineer",
+    "available_hours_per_week": 8,
+    "preferred_delivery_mode": "hybrid"
+  },
+  {
+    "student_id": "S002",
+    "name": "Bina Gurung",
+    "gpa": 2.9,
+    "completed_courses": ["CS101"],
+    "interests": {"software_development": 0.8, "web_development": 0.9, "design": 0.4},
+    "skills": {"programming": 3, "javascript": 2, "problem_solving": 3},
+    "career_goal": "web_developer",
+    "available_hours_per_week": 6,
+    "preferred_delivery_mode": "online"
+  },
+  {
+    "student_id": "S003",
+    "name": "Chandra Rai",
+    "gpa": 3.7,
+    "completed_courses": ["CS101", "CS201", "MA210", "DS220"],
+    "interests": {"data_science": 0.95, "business_analytics": 0.5, "artificial_intelligence": 0.6},
+    "skills": {"statistics": 5, "data_analysis": 4, "programming": 4},
+    "career_goal": "data_scientist",
+    "available_hours_per_week": 9,
+    "preferred_delivery_mode": "hybrid"
+  }
+]
